@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio de Projetos - IFBA Seabra</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <section>
+      <main class="banner">
+        <div class="menu-superior">
+          <div class="logotipo">
+            <img alt="logotipo-ifba-seabra" src="img/logo-ifba-seabra.png" />
+          </div>
+          <nav class="menu-options">
+            <div class="menu-items">
+              <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="equipe.html">Equipe</a></li>
+                <li><a href="index.html#sistemas">Sistemas</a></li>
+              </ul>
+            </div>
+            <div class="search-bar">
+              <input
+                type="search"
+                placeholder="O que você procura?"
+                aria-label="Buscar"
+              />
+              <button type="button" aria-label="Pesquisar"></button>
+            </div>
+          </nav>
+        </div>
+
+        <div class="principal">
+          <div class="conteudo">
+            <div id="ifba-descricao">IFBA - CAMPUS SEABRA</div>
+            <div>
+              <h1 class="titulo">Ecossistema</h1>
+              <h1 class="titulo-destaque">Digital</h1>
+            </div>
+            <div id="texto-descritivo">
+              Conheça as pessoas e os projetos desenvolvidos no<br />
+              IFBA Campus Seabra.
+            </div>
+            <div class="banner-buttons">
+              <a
+                href="https://portal.ifba.edu.br/seabra/institucional/o-campus"
+                target="_blank"
+                id="site-oficial"
+                >SITE OFICIAL
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  x="0px"
+                  y="0px"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 30 30"
+                  fill="#fff"
+                >
+                  <path
+                    d="M 25.980469 2.9902344 A 1.0001 1.0001 0 0 0 25.869141 3 L 20 3 A 1.0001 1.0001 0 1 0 20 5 L 23.585938 5 L 13.292969 15.292969 A 1.0001 1.0001 0 1 0 14.707031 16.707031 L 25 6.4140625 L 25 10 A 1.0001 1.0001 0 1 0 27 10 L 27 4.1269531 A 1.0001 1.0001 0 0 0 25.980469 2.9902344 z M 6 7 C 4.9069372 7 4 7.9069372 4 9 L 4 24 C 4 25.093063 4.9069372 26 6 26 L 21 26 C 22.093063 26 23 25.093063 23 24 L 23 14 L 23 11.421875 L 21 13.421875 L 21 16 L 21 24 L 6 24 L 6 9 L 14 9 L 16 9 L 16.578125 9 L 18.578125 7 L 16 7 L 14 7 L 6 7 z"
+                  ></path>
+                </svg>
+              </a>
+              <a href="index.html" id="conheca-equipe"
+                >CONHEÇA NOSSOS PROJETOS</a
+              >
+            </div>
+          </div>
+          <div class="circulo-vermelho"></div>
+          <!-- <div class="esfera-verde"></div> -->
+          <div class="img-ifba">
+            <img
+              alt="Entrada do IFBA Campus Seabra"
+              src="img/campus-seabra.jpg"
+            />
+          </div>
+        </div>
+      </main>
+
+      <div class="ondas">
+        <svg viewBox="0 0 1440 200" preserveAspectRatio="none">
+          <path
+            d="M0,90 C300,10 500,180 800,140 C1100,100 1250,40 1440,70 V200 H0 Z"
+            fill="#8BCB70"
+          />
+
+          <path
+            d="M0,120 C300,40 520,190 850,160 C1150,130 1300,70 1440,90 V200 H0 Z"
+            fill="#B5121B"
+          />
+
+          <path
+            d="M0,145 C350,80 600,200 900,175 C1200,150 1320,110 1440,120 V200 H0 Z"
+            fill="#07552B"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <section class="content-section people-section">
+      <div class="people-toolbar">
+        <label class="search-box"
+          ><span aria-hidden="true">⌕</span
+          ><input
+            id="peopleSearch"
+            type="search"
+            placeholder="Buscar por nome, projeto ou área de atuação..."
+            autocomplete="off"
+        /></label>
+        <div class="filter-group" role="group" aria-label="Filtrar integrantes">
+          <button class="filter-chip" data-filter="Professor">
+            Professores
+          </button>
+          <button class="filter-chip" data-filter="Discente">Discentes</button>
+          <button class="filter-chip" data-filter="Técnico">Técnicos</button>
+        </div>
+      </div>
+
+      <section
+        class="people-group"
+        data-group="Professor"
+        id="equipe"
+        style="margin-top: -40px"
+      >
+        <div class="section-heading compact-heading">
+          <div>
+            <span class="heading-rule"></span>
+            <div>
+              <h2>Professores</h2>
+              <p>Profissionais que lideram e orientam nossos projetos.</p>
+            </div>
+          </div>
+        </div>
+        <div class="people-grid">
+          <article
+            class="person-card"
+            data-person="fulano"
+            data-type="Professor"
+            data-search="fulano de tal coordenador projeto tecnologia horta escolar segurança digital"
+          >
+            <div class="avatar"><span>FT</span></div>
+            <h3>Fulano de Tal</h3>
+            <p>Coordenador de Projetos</p>
+            <button class="small-button profile-open" data-person="fulano">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+
+          <article
+            class="person-card green"
+            data-person="maria"
+            data-type="Professor"
+            data-search="maria silva professora desenvolvedora educação pesquisa"
+          >
+            <div class="avatar"><span>MS</span></div>
+            <h3>Maria Silva</h3>
+            <p>Professora e desenvolvedora</p>
+            <button class="small-button profile-open" data-person="maria">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+          <article
+            class="person-card"
+            data-person="joao"
+            data-type="Professor"
+            data-search="joão pereira professor pesquisador tecnologia"
+          >
+            <div class="avatar"><span>JP</span></div>
+            <h3>João Pereira</h3>
+            <p>Professor e pesquisador</p>
+            <button class="small-button profile-open" data-person="joao">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+          <article
+            class="person-card green"
+            data-person="ana"
+            data-type="Professor"
+            data-search="ana souza professora orientadora pesquisa"
+          >
+            <div class="avatar"><span>AS</span></div>
+            <h3>Ana Souza</h3>
+            <p>Professora e orientadora</p>
+            <button class="small-button profile-open" data-person="ana">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+          <article
+            class="person-card"
+            data-person="carlos"
+            data-type="Professor"
+            data-search="carlos oliveira professor pesquisador"
+          >
+            <div class="avatar"><span>CO</span></div>
+            <h3>Carlos Oliveira</h3>
+            <p>Professor e pesquisador</p>
+            <button class="small-button profile-open" data-person="carlos">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="people-group" data-group="Discente">
+        <div class="section-heading compact-heading">
+          <div>
+            <span class="heading-rule"></span>
+            <div>
+              <h2>Discentes</h2>
+              <p>
+                Estudantes que contribuem com ideias, desenvolvimento e
+                inovação.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="people-grid">
+          <article
+            class="person-card"
+            data-person="pedro"
+            data-type="Discente"
+            data-search="pedro santos estudante ti suporte"
+          >
+            <div class="avatar"><span>PS</span></div>
+            <h3>Pedro Santos</h3>
+            <p>Estudante de TI</p>
+            <button class="small-button profile-open" data-person="pedro">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+          <article
+            class="person-card green"
+            data-person="larissa"
+            data-type="Discente"
+            data-search="larissa rocha estudante ads desenvolvimento"
+          >
+            <div class="avatar"><span>LR</span></div>
+            <h3>Larissa Rocha</h3>
+            <p>Estudante de ADS</p>
+            <button class="small-button profile-open" data-person="larissa">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+          <article
+            class="person-card"
+            data-person="gabriel"
+            data-type="Discente"
+            data-search="gabriel lima estudante engenharia"
+          >
+            <div class="avatar"><span>GL</span></div>
+            <h3>Gabriel Lima</h3>
+            <p>Estudante de Engenharia</p>
+            <button class="small-button profile-open" data-person="gabriel">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+          <article
+            class="person-card green"
+            data-person="raquel"
+            data-type="Discente"
+            data-search="raquel mendes estudante informática"
+          >
+            <div class="avatar"><span>RM</span></div>
+            <h3>Raquel Mendes</h3>
+            <p>Estudante de Informática</p>
+            <button class="small-button profile-open" data-person="raquel">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+          <article
+            class="person-card"
+            data-person="matheus"
+            data-type="Discente"
+            data-search="matheus carvalho estudante ti"
+          >
+            <div class="avatar"><span>MC</span></div>
+            <h3>Matheus Carvalho</h3>
+            <p>Estudante de TI</p>
+            <button class="small-button profile-open" data-person="matheus">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="people-group" data-group="Técnico">
+        <div class="section-heading compact-heading">
+          <div>
+            <span class="heading-rule"></span>
+            <div>
+              <h2>Técnicos</h2>
+              <p>
+                Profissionais que apoiam a infraestrutura e as iniciativas
+                digitais.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="people-grid">
+          <article
+            class="person-card"
+            data-person="marcos"
+            data-type="Técnico"
+            data-search="marcos santos técnico tecnologia informação"
+          >
+            <div class="avatar"><span>MS</span></div>
+            <h3>Marcos Santos</h3>
+            <p>Técnico de TI</p>
+            <button class="small-button profile-open" data-person="marcos">
+              Ver projetos <span>→</span>
+            </button>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <div class="modal-backdrop" id="profileModal" aria-hidden="true">
+      <section
+        class="profile-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalName"
+      >
+        <button class="modal-close" aria-label="Fechar modal">×</button>
+        <div class="modal-profile-head">
+          <div class="avatar avatar-large">
+            <span id="modalInitials">FT</span>
+          </div>
+          <div class="modal-person-info">
+            <h2 id="modalName">Fulano de Tal</h2>
+            <p id="modalRole">Coordenador de Projeto</p>
+            <div class="contact-line">
+              <span>✉ <span id="modalEmail">fulano@ifba.edu.br</span></span
+              ><span>♟ <span id="modalType">Professor</span></span>
+            </div>
+          </div>
+          <div class="areas-box">
+            <h3>⚙ Áreas de atuação</h3>
+            <div id="modalAreas" class="tag-list">
+              <span>Tecnologia</span><span>Educação</span><span>Pesquisa</span>
+            </div>
+          </div>
+        </div>
+        <p class="modal-bio" id="modalBio">
+          Coordenador de projetos e professor do IFBA Campus Seabra, atuando no
+          desenvolvimento de soluções inovadoras para a educação e a comunidade.
+        </p>
+        <div class="modal-section-title">
+          <h3>▰ Projetos</h3>
+        </div>
+        <div class="modal-projects" id="modalProjects"></div>
+        <div class="modal-section-title collaborators-title">
+          <h3>♟ Demais pessoas envolvidas</h3>
+          <span id="collaboratorCount"></span>
+        </div>
+        <div class="collaborators" id="modalCollaborators"></div>
+        <button class="button button-dark modal-done">× Fechar</button>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div class="socials">
+        <a href="#" aria-label="Facebook">f</a
+        ><a href="#" aria-label="Instagram">◎</a
+        ><a href="#" aria-label="YouTube">▶</a>
+      </div>
+      <p>
+        © 2026. Todos os direitos reservados. <span>|</span> IFBA Campus Seabra
+      </p>
+      <a class="footer-about" href="#">Sobre</a>
+    </footer>
+  </body>
+</html>
